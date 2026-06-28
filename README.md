@@ -7,10 +7,54 @@ A small Node.js repository that prints various star, number, and alphabet patter
 This repository includes the following pattern programs:
 
 - BlockPattern.js - prints a full block of stars
+
+```text
+*****
+*****
+*****
+*****
+*****
+```
+
 - RightAngleTriangle.js - prints a right-angle triangle of stars
+
+```text
+*
+**
+***
+****
+*****
+```
+
 - RightAngleTriangleWithNumbers.js - prints a right-angle triangle using numbers
+
+```text
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+```
+
 - RightAngleTriangleWithAlphabets.js - prints a right-angle triangle using alphabets
+
+```text
+A
+A B
+A B C
+A B C D
+A B C D E
+```
+
 - InvertedRightAngleTriangle.js - prints an inverted right-angle triangle of stars
+
+```text
+*****
+****
+***
+**
+*
+```
 
 ## Prerequisites
 
